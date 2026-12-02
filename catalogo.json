@@ -1,5 +1,5 @@
 {
- "version": 19,
+ "version": 20,
  "groups": [
   {
    "id": "py-1",
@@ -19,8 +19,7 @@
      "id": "telefuturo_alt",
      "url": "https://zn1tf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8?k=8adac7dfcac19533c681aafe28ce1bfc65ba7953d3da3e2f9f1a97aac55763e8&exp=1784217830",
      "type": "auto",
-     "visible": false,
-     "note": "link caido"
+     "visible": true
     },
     {
      "name": "LaTele",
@@ -252,8 +251,7 @@
      "id": "latribu",
      "url": "https://live2.eu-north-1a.cf.dmcdn.net/sec2(WoxZI8e2BEx82GTtJ4zANKnVG7PW_JCLDlUguejw-HWA3qmux19H-Ee7L_nBA-a9TH0rqrrrtJEvoW0hgRRgSeekTixXvSBicGO5owUBRCV5eVyREP-lWWlHLFcu3rB5)/cloud/3/x9zkxlu/s/live-720.m3u8",
      "type": "auto",
-     "visible": false,
-     "note": "fuera de servicio"
+     "visible": true
     },
     {
      "name": "SNT PY",
@@ -3863,5 +3861,5 @@
    ]
   }
  ],
- "updated": "2026-11-23T19:31:14.136Z"
+ "updated": "2026-12-02T09:29:35.736Z"
 }
