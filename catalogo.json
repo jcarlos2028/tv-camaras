@@ -1,5 +1,5 @@
 {
- "version": 26,
+ "version": 27,
  "groups": [
   {
    "id": "py-1",
@@ -175,7 +175,7 @@
     {
      "name": "Popu TV (Alt)",
      "id": "poputv_alt",
-     "url": "https://zn1gen.desdeparaguay.net/universotv/universotv_py_alta/playlist.m3u8?k=452e7310b8c64bdad2144c9b77cdee42a9eca2520f9234df64a2e151c2cab96f&exp=1781655553",
+     "url": "https://zn1gen.desdeparaguay.net/universotv/universotv_py_alta/chunklist_w1679641134.m3u8?k=c34a7197c56188802eacfb20e4b1bd69c7f6def4e0229d1818c52a617662f494&exp=1796382754",
      "type": "auto",
      "visible": true,
      "live": true
@@ -3907,5 +3907,5 @@
    ]
   }
  ],
- "updated": "2026-12-04T10:58:54.512Z"
+ "updated": "2026-12-04T11:16:41.774Z"
 }
