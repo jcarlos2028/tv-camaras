@@ -1,5 +1,5 @@
 {
- "version": 23,
+ "version": 24,
  "groups": [
   {
    "id": "py-1",
@@ -51,14 +51,16 @@
      "id": "telefuturo_alt",
      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "NPY",
      "id": "npy",
      "url": "https://copacogen.desdeparaguay.net/npy/npy_py_alta/playlist.m3u8?admin=tvaccion",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "GEN",
@@ -81,28 +83,32 @@
      "id": "rcctv",
      "url": "https://copacoradios.desdeparaguay.net/rcctv/rcctv/playlist.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "A24",
      "type": "m3u8",
      "url": "https://orbitatv.netlify.app/.netlify/functions/proxy-manifest?canal=a24nuevo",
      "id": "c001",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Paraguay TV",
      "id": "paraguaytv",
      "url": "https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Venus TV",
      "id": "venus",
      "url": "https://rds3gen.desdeparaguay.net/venusmedia/venusmedia/.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Venus TV (Alt)",
@@ -116,14 +122,16 @@
      "id": "mitv",
      "url": "https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "UGA TV",
      "id": "ugatv",
      "url": "https://www.desdeparaguay.com/ugatv",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "GO TV",
@@ -145,42 +153,48 @@
      "id": "brunomasi",
      "url": "https://www.desdeparaguay.com/brunomasitv",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Canal Pro",
      "id": "canalpro",
      "url": "https://www.desdeparaguay.com/pro",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Popu TV",
      "id": "poputv",
      "url": "https://www.desdeparaguay.com/poputv",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Popu TV (Alt)",
      "id": "poputv_alt",
      "url": "https://zn1gen.desdeparaguay.net/universotv/universotv_py_alta/playlist.m3u8?k=452e7310b8c64bdad2144c9b77cdee42a9eca2520f9234df64a2e151c2cab96f&exp=1781655553",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Productiva",
      "id": "productiva",
      "url": "https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "La Unión",
      "id": "launion",
      "url": "https://copacogen.desdeparaguay.net/800tv/800tv/playlist.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Ñanduti TV",
@@ -195,42 +209,48 @@
      "id": "chaquena",
      "url": "https://copacogen.desdeparaguay.net/tvchaquena/tvchaquena/playlist.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Monumental",
      "id": "monumentaltv",
      "url": "https://copacogen.desdeparaguay.net/monumentaltv/monumentaltv_alta/playlist.m3u8?admin=tvaccion",
      "type": "auto",
-     "visible": true
+     "visible": false,
+     "note": "caido"
     },
     {
      "name": "Ñande Jara Ñe'e",
      "id": "nandejaranee",
      "url": "https://copacogen.desdeparaguay.net/nandejaraneetv/nandejaraneetv/playlist.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "HEI",
      "id": "heitv",
      "url": "https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Villa Elisa TV",
      "id": "villaelisa",
      "url": "https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/playlist.m3u8?admin=nacion",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "RNP TV",
      "id": "rnptv",
      "url": "https://stream.paraguaytv.gov.py/memfs/ea8a90e9-10f7-4b00-8e88-42f4a838d74b.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "República TV",
@@ -244,14 +264,16 @@
      "id": "sanroquedigital",
      "url": "https://lbgo.bozztv.com/ssh101/ssh101/sanroquedigital/playlist.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "La Tribu PY",
      "id": "latribu",
      "url": "https://live2.eu-north-1a.cf.dmcdn.net/sec2(WoxZI8e2BEx82GTtJ4zANKnVG7PW_JCLDlUguejw-HWA3qmux19H-Ee7L_nBA-a9TH0rqrrrtJEvoW0hgRRgSeekTixXvSBicGO5owUBRCV5eVyREP-lWWlHLFcu3rB5)/cloud/3/x9zkxlu/s/live-720.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": false,
+     "note": "sin señal"
     },
     {
      "name": "SNT PY",
@@ -282,21 +304,24 @@
      "type": "m3u8",
      "url": "https://rds3.desdeparaguay.net/caritastv/caritastv/chunklist_w1085574894.m3u8",
      "id": "c002",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Suseso TV PY",
      "id": "susesotv",
      "url": "https://edge.enhdtv.com/8060/tracks-v1a1/mono.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "TV E40",
      "type": "m3u8",
      "url": "https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion",
      "id": "c003",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Canal 7 Curuguaty (AGRTV)",
@@ -318,42 +343,49 @@
      "type": "m3u8",
      "url": "http://45.170.130.224:8000/play/a032/index.m3u8?hls",
      "id": "c007",
-     "visible": true
+     "visible": false,
+     "live": true,
+     "note": "caido"
     },
     {
      "name": "Educanal",
      "type": "m3u8",
      "url": "https://cloudtv.streaming.com.py/educanalpy/educanalpy/chunklist_w838772521.m3u8",
      "id": "c008",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "TV Cable Liberacion",
      "type": "m3u8",
      "url": "https://lbgo.bozztv.com/ssh101/ssh101/pyeventos/chunks.m3u8?lb_backend_hint=7",
      "id": "c009",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Cadtv",
      "type": "m3u8",
      "url": "https://videoserver.tmcreativos.com:19360/dcsajkpvrh/dcsajkpvrh.m3u8",
      "id": "c010",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "KOA TV",
      "type": "m3u8",
      "url": "https://tv.koaradio.net/q720/index.m3u8",
      "id": "c011",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Itapua Noticias",
      "type": "m3u8",
      "url": "https://server.conexionradio.online/memfs/37f0b34b-9a1d-4c55-a0d0-bc15d9ae1cd0_output_0.m3u8?session=WgcAxtQGzgeT2CuVUnoP4E",
      "id": "c012",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Fiera TV",
@@ -410,7 +442,8 @@
      "id": "interior_redinteriortv",
      "url": "https://video.wilohosting.com:19360/redinteriortv/redinteriortv.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Santa Rita Visión",
@@ -425,35 +458,40 @@
      "id": "interior_obediratv",
      "url": "https://video.hostingcaaguazu.com:19360/obediratv/obediratv.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Canal 8",
      "id": "interior_canal8",
      "url": "https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Cosmo TV",
      "id": "interior_cosmostv",
      "url": "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Regional TV",
      "id": "interior_regionaltv",
      "url": "https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "TV Canindeyú",
      "id": "interior_tvcanindeyu",
      "url": "https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Telequince",
@@ -467,42 +505,48 @@
      "id": "interior_oasistv",
      "url": "https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Oviedo TV",
      "id": "interior_oviedotv",
      "url": "https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Uniradiotv",
      "id": "interior_unitv",
      "url": "https://video.hostingcaaguazu.com:19360/uniradiotv/uniradiotv.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "TV Max",
      "id": "interior_tvmax",
      "url": "https://video.wilohosting.com:19360/tvmax/tvmax.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "El Observador",
      "id": "interior_elobservador",
      "url": "https://video.hostingcaaguazu.com:19360/elobservador/elobservador.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Red Digital (San Pedro)",
      "type": "m3u8",
      "url": "https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8",
      "id": "c020",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Órbita TV",
@@ -516,7 +560,8 @@
      "id": "interior_guairatv",
      "url": "https://cloudtv.streaming.com.py/guairatv/guairatv/chunklist_w1434474602.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Guairá TV (Alt)",
@@ -530,7 +575,8 @@
      "id": "interior_concepciontv",
      "url": "https://cloudtv.streaming.com.py/concepciontv/concepciontv/chunklist_w1421852306.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "Cambyretá TV",
@@ -3861,5 +3907,5 @@
    ]
   }
  ],
- "updated": "2026-12-04T10:03:03.381Z"
+ "updated": "2026-12-04T10:13:18.249Z"
 }
