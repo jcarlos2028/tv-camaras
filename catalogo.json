@@ -1,5 +1,5 @@
 {
- "version": 21,
+ "version": 22,
  "groups": [
   {
    "id": "py-1",
@@ -15,12 +15,11 @@
      "live": true
     },
     {
-     "name": "Telefuturo (Alt)",
+     "name": "5 dias Tv",
      "id": "telefuturo_alt",
-     "url": "https://zn1tf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8?k=8adac7dfcac19533c681aafe28ce1bfc65ba7953d3da3e2f9f1a97aac55763e8&exp=1784217830",
+     "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8",
      "type": "auto",
-     "visible": false,
-     "note": "link caido"
+     "visible": true
     },
     {
      "name": "LaTele",
@@ -3862,5 +3861,5 @@
    ]
   }
  ],
- "updated": "2026-12-02T11:04:42.420Z"
+ "updated": "2026-12-04T10:02:45.824Z"
 }
