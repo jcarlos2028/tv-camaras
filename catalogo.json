@@ -1,5 +1,5 @@
 {
- "version": 22,
+ "version": 23,
  "groups": [
   {
    "id": "py-1",
@@ -13,13 +13,6 @@
      "type": "auto",
      "visible": true,
      "live": true
-    },
-    {
-     "name": "5 dias Tv",
-     "id": "telefuturo_alt",
-     "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8",
-     "type": "auto",
-     "visible": true
     },
     {
      "name": "LaTele",
@@ -52,6 +45,13 @@
      "type": "auto",
      "visible": true,
      "live": true
+    },
+    {
+     "name": "5 dias Tv",
+     "id": "telefuturo_alt",
+     "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8",
+     "type": "auto",
+     "visible": true
     },
     {
      "name": "NPY",
@@ -3861,5 +3861,5 @@
    ]
   }
  ],
- "updated": "2026-12-04T10:02:45.824Z"
+ "updated": "2026-12-04T10:03:03.381Z"
 }
