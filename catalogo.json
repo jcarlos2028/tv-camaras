@@ -1,5 +1,5 @@
 {
- "version": 27,
+ "version": 28,
  "groups": [
   {
    "id": "py-1",
@@ -3120,6 +3120,14 @@
      "type": "radio",
      "id": "c222",
      "visible": true
+    },
+    {
+     "id": "nmxhntya41f",
+     "name": "Radio Luz",
+     "url": "https://stm01.dialpy.com:8040/radioluz",
+     "type": "radio",
+     "visible": true,
+     "freq": "101.5fm"
     }
    ]
   },
@@ -3907,5 +3915,5 @@
    ]
   }
  ],
- "updated": "2026-12-04T11:16:41.774Z"
+ "updated": "2026-12-10T14:37:28.802Z"
 }
