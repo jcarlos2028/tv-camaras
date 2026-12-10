@@ -1,5 +1,5 @@
 {
- "version": 30,
+ "version": 31,
  "config": {
   "whatsapp": "595983408836",
   "redes": [
@@ -195,6 +195,14 @@
      "type": "radio",
      "url": "https://mdstrm.com/audio/62d81cfbbfbcee0837ba1b60/icecast.audio",
      "visible": true
+    },
+    {
+     "id": "nmxi5keclua",
+     "name": "Radio Luz",
+     "url": "https://stm01.dialpy.com:8040/radioluz",
+     "type": "radio",
+     "visible": true,
+     "freq": ""
     }
    ]
   },
@@ -239,5 +247,5 @@
   }
  ],
  "ads": [],
- "updated": "2026-12-10T22:52:19.888Z"
+ "updated": "2026-12-10T22:53:35.942Z"
 }
