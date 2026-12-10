@@ -1,5 +1,5 @@
 {
- "version": 29,
+ "version": 30,
  "config": {
   "whatsapp": "595983408836",
   "redes": [
@@ -219,25 +219,25 @@
      "name": "Sentido Brasil",
      "type": "iframe",
      "url": "https://playerv.logicahost.com.br/video-ip-camera/portovelhomamore//false/false/V2tjeGMyRXhjRmhQU0dSUFVYcFdlbGxxU210alJtdDVVbTA1YVUwd05IZFVSekZQWkcxS1ZFNVhiR3BhZWpBNStS/16:9/V1ZWb1UwMUhUa2xVVkZwTlpWUm5PUT09K1I=/fozpontedaamizadesentidobrasil.stream/",
-     "visible": true
+     "visible": false
     },
     {
      "id": "c167",
      "name": "Aduana BR-277",
      "type": "m3u8",
      "url": "https://video04.logicahost.com.br/portovelhomamore/fozaduanapontedaamizade.stream/chunklist_w450042140.m3u8",
-     "visible": true
+     "visible": false
     },
     {
      "id": "c168",
      "name": "BR-277 Sent. Ponte",
      "type": "iframe",
      "url": "https://playerv.logicahost.com.br/video-ip-camera/portaldacidade//false/false/V2tjeGMyRXhjRmhQU0dST1lWUldlbGxxU210alJtdDVVbTA1YVUwd05IZFVSekZQWkcxS1ZFNVhiR3BhZWpBNStS/16:9/aHR0cHM6Ly8rMQ==/fozsentidopontedaamizade01.stream/",
-     "visible": true
+     "visible": false
     }
    ]
   }
  ],
  "ads": [],
- "updated": "2026-12-10T22:51:39.708Z"
+ "updated": "2026-12-10T22:52:19.888Z"
 }
