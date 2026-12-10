@@ -1,5 +1,5 @@
 {
- "version": 31,
+ "version": 32,
  "config": {
   "whatsapp": "595983408836",
   "redes": [
@@ -106,6 +106,14 @@
      "visible": true
     },
     {
+     "id": "nmxi5keclua",
+     "name": "Radio Luz",
+     "url": "https://stm01.dialpy.com:8040/radioluz",
+     "type": "radio",
+     "visible": true,
+     "freq": ""
+    },
+    {
      "id": "c218",
      "name": "Radio Máxima",
      "type": "radio",
@@ -195,14 +203,6 @@
      "type": "radio",
      "url": "https://mdstrm.com/audio/62d81cfbbfbcee0837ba1b60/icecast.audio",
      "visible": true
-    },
-    {
-     "id": "nmxi5keclua",
-     "name": "Radio Luz",
-     "url": "https://stm01.dialpy.com:8040/radioluz",
-     "type": "radio",
-     "visible": true,
-     "freq": ""
     }
    ]
   },
@@ -247,5 +247,5 @@
   }
  ],
  "ads": [],
- "updated": "2026-12-10T22:53:35.942Z"
+ "updated": "2026-12-10T22:54:02.167Z"
 }
