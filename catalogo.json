@@ -1,5 +1,5 @@
 {
- "version": 28,
+ "version": 29,
  "groups": [
   {
    "id": "py-1",
@@ -688,7 +688,8 @@
      "id": "ar_eltrece",
      "url": "https://livetrx01.vodgc.net/eltrecetv/index.m3u8",
      "type": "auto",
-     "visible": true
+     "visible": true,
+     "live": true
     },
     {
      "name": "El Trece Alt 🇦🇷",
@@ -3915,5 +3916,5 @@
    ]
   }
  ],
- "updated": "2026-12-10T14:37:28.802Z"
+ "updated": "2026-12-11T02:03:36.517Z"
 }
