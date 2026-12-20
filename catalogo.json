@@ -1,5 +1,5 @@
 {
- "version": 30,
+ "version": 31,
  "groups": [
   {
    "id": "py-1",
@@ -1352,7 +1352,7 @@
      "visible": true
     },
     {
-     "name": "TV Paranaense 🇧🇷",
+     "name": "SBT, Para🇧🇷",
      "id": "br_tvparanaense",
      "url": "https://video09.logicahost.com.br/tvparaense/tvparaense/chunklist_w532657198.m3u8",
      "type": "auto",
@@ -3917,5 +3917,5 @@
    ]
   }
  ],
- "updated": "2026-12-11T02:04:36.733Z"
+ "updated": "2026-12-20T13:35:11.220Z"
 }
