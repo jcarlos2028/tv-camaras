@@ -1,5 +1,5 @@
 {
- "version": 35,
+ "version": 36,
  "groups": [
   {
    "id": "py-1",
@@ -1759,6 +1759,15 @@
      "url": "https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8",
      "type": "auto",
      "visible": true,
+     "live": true
+    },
+    {
+     "id": "nmxzckf6rj4",
+     "name": "Band",
+     "url": "https://beyond.spalla.io/player/?live=019a797e-eeb8-7eda-9518-132403ccb160&muted=1&autoplay=0",
+     "type": "auto",
+     "visible": false,
+     "note": "Completar el link y mostrar",
      "live": true
     }
    ]
@@ -3949,5 +3958,5 @@
    ]
   }
  ],
- "updated": "2026-12-22T23:38:47.889Z"
+ "updated": "2026-12-22T23:43:19.520Z"
 }
