@@ -1,5 +1,5 @@
 {
- "version": 32,
+ "version": 33,
  "groups": [
   {
    "id": "py-1",
@@ -1744,6 +1744,15 @@
      "type": "auto",
      "visible": true,
      "live": true
+    },
+    {
+     "id": "nmxzcfpbtjq",
+     "name": "CATV 2",
+     "url": "https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8",
+     "type": "auto",
+     "visible": false,
+     "note": "Completar el link y mostrar",
+     "live": true
     }
    ]
   },
@@ -1933,6 +1942,14 @@
      "url": "http://138.121.15.230:9002/CINECANAL/index.m3u8",
      "id": "c096",
      "visible": true
+    },
+    {
+     "id": "nmxzce5b76k",
+     "name": "Nuevo",
+     "url": "",
+     "type": "auto",
+     "visible": false,
+     "note": "Completar el link y mostrar"
     }
    ]
   },
@@ -3925,5 +3942,5 @@
    ]
   }
  ],
- "updated": "2026-12-22T23:35:55.121Z"
+ "updated": "2026-12-22T23:37:32.087Z"
 }
