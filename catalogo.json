@@ -1,5 +1,5 @@
 {
- "version": 37,
+ "version": 38,
  "groups": [
   {
    "id": "py-1",
@@ -1754,17 +1754,17 @@
      "live": true
     },
     {
-     "id": "nmxzcgufqv2",
-     "name": "Master TV",
-     "url": "https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8",
+     "id": "nmxzckf6rj4",
+     "name": "Band",
+     "url": "https://beyond.spalla.io/player/?live=019a797e-eeb8-7eda-9518-132403ccb160&muted=1&autoplay=0",
      "type": "auto",
      "visible": true,
      "live": true
     },
     {
-     "id": "nmxzckf6rj4",
-     "name": "Band",
-     "url": "https://beyond.spalla.io/player/?live=019a797e-eeb8-7eda-9518-132403ccb160&muted=1&autoplay=0",
+     "id": "nmxzcgufqv2",
+     "name": "Master TV",
+     "url": "https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8",
      "type": "auto",
      "visible": true,
      "live": true
@@ -3957,5 +3957,5 @@
    ]
   }
  ],
- "updated": "2026-12-22T23:46:12.158Z"
+ "updated": "2026-12-22T23:50:09.776Z"
 }
