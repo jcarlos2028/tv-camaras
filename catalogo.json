@@ -1,5 +1,5 @@
 {
- "version": 33,
+ "version": 34,
  "groups": [
   {
    "id": "py-1",
@@ -1750,8 +1750,7 @@
      "name": "CATV 2",
      "url": "https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8",
      "type": "auto",
-     "visible": false,
-     "note": "Completar el link y mostrar",
+     "visible": true,
      "live": true
     }
    ]
@@ -3942,5 +3941,5 @@
    ]
   }
  ],
- "updated": "2026-12-22T23:37:32.087Z"
+ "updated": "2026-12-22T23:37:47.626Z"
 }
