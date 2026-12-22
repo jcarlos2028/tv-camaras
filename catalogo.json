@@ -1,5 +1,5 @@
 {
- "version": 34,
+ "version": 35,
  "groups": [
   {
    "id": "py-1",
@@ -1749,6 +1749,14 @@
      "id": "nmxzcfpbtjq",
      "name": "CATV 2",
      "url": "https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8",
+     "type": "auto",
+     "visible": true,
+     "live": true
+    },
+    {
+     "id": "nmxzcgufqv2",
+     "name": "Master TV",
+     "url": "https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8",
      "type": "auto",
      "visible": true,
      "live": true
@@ -3941,5 +3949,5 @@
    ]
   }
  ],
- "updated": "2026-12-22T23:37:47.626Z"
+ "updated": "2026-12-22T23:38:47.889Z"
 }
