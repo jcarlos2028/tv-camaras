@@ -1,5 +1,5 @@
 {
- "version": 31,
+ "version": 32,
  "groups": [
   {
    "id": "py-1",
@@ -1733,6 +1733,14 @@
      "id": "nmwtj48vhdf",
      "name": "Times Brasil",
      "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8",
+     "type": "auto",
+     "visible": true,
+     "live": true
+    },
+    {
+     "id": "nmxzcd6hghh",
+     "name": "CATV 1",
+     "url": "https://5b33b873179a2.streamlock.net:1443/live/livestream/playlist.m3u8",
      "type": "auto",
      "visible": true,
      "live": true
@@ -3917,5 +3925,5 @@
    ]
   }
  ],
- "updated": "2026-12-20T13:35:11.220Z"
+ "updated": "2026-12-22T23:35:55.121Z"
 }
