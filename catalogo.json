@@ -1,5 +1,5 @@
 {
- "version": 41,
+ "version": 42,
  "groups": [
   {
    "id": "py-1",
@@ -17,7 +17,7 @@
     {
      "name": "LaTele",
      "id": "latele",
-     "url": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion",
+     "url": "https://copaco.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion",
      "type": "auto",
      "visible": true,
      "live": true
@@ -3957,5 +3957,5 @@
    ]
   }
  ],
- "updated": "2026-12-23T00:05:13.457Z"
+ "updated": "2026-12-23T12:48:11.710Z"
 }
