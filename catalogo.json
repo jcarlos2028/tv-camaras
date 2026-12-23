@@ -1,5 +1,5 @@
 {
- "version": 42,
+ "version": 43,
  "groups": [
   {
    "id": "py-1",
@@ -15,17 +15,17 @@
      "live": true
     },
     {
-     "name": "LaTele",
-     "id": "latele",
-     "url": "https://copaco.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion",
+     "name": "Mega TV",
+     "id": "mega",
+     "url": "https://www.desde-paraguay.com/mega.m3u8",
      "type": "auto",
      "visible": true,
      "live": true
     },
     {
-     "name": "Mega TV",
-     "id": "mega",
-     "url": "https://www.desde-paraguay.com/mega.m3u8",
+     "name": "LaTele",
+     "id": "latele",
+     "url": "https://copaco.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion",
      "type": "auto",
      "visible": true,
      "live": true
@@ -3957,5 +3957,5 @@
    ]
   }
  ],
- "updated": "2026-12-23T12:48:11.710Z"
+ "updated": "2026-12-23T12:50:33.342Z"
 }
