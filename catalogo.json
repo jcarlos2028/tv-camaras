@@ -1,5 +1,5 @@
 {
- "version": 40,
+ "version": 41,
  "groups": [
   {
    "id": "py-1",
@@ -1757,7 +1757,7 @@
      "id": "nmxzckf6rj4",
      "name": "Band",
      "url": "https://beyond.spalla.io/player/?live=019a797e-eeb8-7eda-9518-132403ccb160&muted=0&autoplay=1",
-     "type": "auto",
+     "type": "nosandbox",
      "visible": true,
      "live": true
     },
@@ -3957,5 +3957,5 @@
    ]
   }
  ],
- "updated": "2026-12-23T00:02:40.576Z"
+ "updated": "2026-12-23T00:05:13.457Z"
 }
